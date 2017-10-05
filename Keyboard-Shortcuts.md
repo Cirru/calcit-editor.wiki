@@ -9,7 +9,7 @@ Tab | nest focused node
 Up | move to parent expression
 Left | move to previous brother node accordingly
 Right | move to next brother node accordingly
-Command v | paste to focused node
+Command e | Go to namespace
 
 ### On token
 
@@ -19,8 +19,9 @@ Shift Tab | unfold expression with only 1 token
 Enter | add token after focus
 Shift Enter | insert token before focus
 Backspace | remove focused token if empty
-Command d | go to definition
+Command d | goto definition
 Command Shift v | paste expression and replace current token
+Command Shift d | create as a definition
 
 ### On expression
 
@@ -35,18 +36,16 @@ Backspace | remove focused expression
 Down | move to first child
 Command b | duplicate focused expression
 Command c | copy focused expression
-Command x | cut focused expression
-Command Shift f | fold/unfold focused expression
 Command d | create definition with expression
+Command v | paste to focused node
+Command x | cut focused expression
 
 ### Editor
 
 Shortcut | Meaning
 ---- | ----
-Command p | Open command palette
-Command Shift d | Create the definition
-Command e | Go to namespace
-Command j | Go to definition below on the sidebar
-Command k | Go to definition above on the sidebar
-Esc | Close command palette
+Command j | goto definition below on the sidebar
+Command k | goto definition above on the sidebar
+Command p | open command palette
+Esc | close command palette
 Command Shift f | goto files
