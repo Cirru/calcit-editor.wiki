@@ -46,6 +46,7 @@ Shortcut | Meaning
 ---- | ----
 Command j | goto definition below on the sidebar
 Command k | goto definition above on the sidebar
+Command i | remove current definition from sidebar
 Command p | open command palette
 Esc | close command palette
 Command Shift f | goto files
