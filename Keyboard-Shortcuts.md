@@ -20,6 +20,7 @@ Enter | add token after focus
 Shift Enter | insert token before focus
 Backspace | remove focused token if empty
 Command d | goto definition
+Command b | peek definition
 Command Shift v | paste expression and replace current token
 Command Shift d | create as a definition
 
