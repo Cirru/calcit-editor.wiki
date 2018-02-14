@@ -10,6 +10,7 @@ Up | move to parent expression
 Left | move to previous brother node accordingly
 Right | move to next brother node accordingly
 Command e | Go to namespace
+Command Shift e | Evaluate code(when REPL is connected)
 
 ### On token
 
@@ -23,6 +24,7 @@ Command d | goto definition
 Command b | peek definition
 Command Shift v | paste expression and replace current token
 Command Shift d | create as a definition
+Command / | search text in docs
 
 ### On expression
 
