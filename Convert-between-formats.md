@@ -6,3 +6,4 @@ Format conversion:
 * [Convert to grouped Cirru Sepal format](https://gist.github.com/jiyinyiyong/f24fd86617c01539b9ecf72cdc5f1a7f)
 * [Convert from Stack Editor to Cumulo Editor](https://gist.github.com/jiyinyiyong/e2d29451b6efc1598acb45b25e86bd4d)
 * [Rename `:author` and `time`](https://gist.github.com/jiyinyiyong/838af4ea37c4e52a4a853001e113c765)
+* [Migrating to `calcit.cirru`](http://repo.cirru.org/cirru-edn/)
