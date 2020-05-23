@@ -11,6 +11,7 @@ Left | move to previous brother node accordingly
 Right | move to next brother node accordingly
 Command e | Go to namespace
 Command Shift e | Evaluate code(when REPL is connected)
+Command `.` | Activate "Picker Mode"
 
 ### On token
 
