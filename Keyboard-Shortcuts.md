@@ -26,6 +26,8 @@ Command b | peek definition
 Command Shift v | paste expression and replace current token
 Command Shift d | create as a definition
 Command / | search text in docs
+Command Enter | insert token before focused expression
+Command Shift Enter | insert token after focused expression
 
 ### On expression
 
