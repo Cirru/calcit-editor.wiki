@@ -39,7 +39,8 @@ Shift Enter | insert expression after focused expression
 Command Enter | prepend token inside focused expression
 Command Shift Enter | append token inside focused expression
 Backspace | remove focused expression
-Down | move to first child
+Down | move to first child of expression
+Shift Down | move to last child of expression
 Command b | duplicate focused expression
 Command c | copy focused expression
 Command d | create definition with expression
